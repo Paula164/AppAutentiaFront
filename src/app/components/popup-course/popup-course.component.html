@@ -1,0 +1,37 @@
+<mat-dialog-content class="pop-up">
+  <div class="container">
+    Course title:
+      <input type="text" placeholder="Title" [(ngModel)]="course.title">
+  </div>
+  <div class="container">
+    Level:
+    <select [(ngModel)]="course.level">
+        <option selected value="0">Select a level...</option>
+        <option value="Básico">Basic</option>
+        <option value="Intermedio">Intermediate</option>
+        <option value="Avanzado">Advanced</option>
+      </select>
+  </div>
+  <div class="container">
+    Hours:
+    <input type="number" name="hours" min="1" max="100">
+  </div>
+  <div class="container">
+    Teacher:
+    <select [(ngModel)]="course.teacher.idTeacher">
+        <option selected value="0">Select a teacher...</option>
+        <option *ngFor="let teacher of teachers" [value]="teacher.idTeacher">{{teacher.teacherName}}</option>
+    </select>
+  </div>
+  <div class="container">
+    Status:
+    <mat-slide-toggle color="primary" [(ngModel)]="course.active">Active</mat-slide-toggle>
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions class="pop-up">
+  <div class="button-display">
+    <button mat-dialog-close class="my-button">Close</button>
+    <button [mat-dialog-close]="course" type="button" class="my-button">Save</button>
+  </div>
+</mat-dialog-actions>

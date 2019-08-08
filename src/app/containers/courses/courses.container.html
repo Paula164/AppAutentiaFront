@@ -1,0 +1,7 @@
+<div>
+    <div class="button-display">
+        <button class="my-button" (click)="openDialog()">Nuevo curso</button>
+    </div>
+    <app-card-list [courses]="courses" (clickEvent)="deleteCourse($event)"></app-card-list>
+</div>
+

@@ -1,0 +1,24 @@
+.image{
+    height:52.5em;
+    background-size:cover; 
+    width:auto;
+    background-image:url('https://www.autentia.com/wp-content/uploads/2018/04/captura720.jpg');
+    background-position:50% 50%;
+
+    .header-home .block-content .block-title {
+
+      font-family: "Montserrat",sans-serif;
+      font-size: 46px;
+      font-weight: 700;
+    }
+
+    .header-home .block-content {
+      top: 50%;
+      left: 50%;
+      position: absolute;
+      transform: translate(-50%, -50%);
+      width: 66.66667%;
+      color: #fff;
+      text-align: center;
+  }
+  }

@@ -1,0 +1,13 @@
+<mat-dialog-content class="pop-up">
+  <div class="container" style="margin-top: 5%">
+    Teacher name:
+    <input type="text" placeholder="Name" [(ngModel)]="teacher.teacherName">
+  </div>
+</mat-dialog-content>
+
+<mat-dialog-actions class="pop-up">
+    <div class="button-display">
+      <button mat-dialog-close class="my-button">Close</button>
+      <button [mat-dialog-close]="teacher" type="button" class="my-button">Save</button>
+    </div>
+  </mat-dialog-actions>

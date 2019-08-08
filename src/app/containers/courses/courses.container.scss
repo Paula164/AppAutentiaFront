@@ -1,0 +1,23 @@
+.button-display {
+    display: flex;
+    justify-content: center;
+    background-color: #f4f7f6;
+
+    .my-button {
+        margin: 110px 0 30px 0;
+        padding: 8px;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: lighter;
+        color: #10069F;
+        background-color: white;
+        border-width: 2px;
+        border-color: #10069F;
+        cursor: pointer;
+    }
+
+    .my-button:hover {
+        background-color: #10069F;
+        color: white;
+    }
+}

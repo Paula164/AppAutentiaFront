@@ -1,0 +1,5 @@
+<div class="list">
+    <div  *ngFor="let course of courses">
+        <app-card [course]="course" (clickEvent)="delete($event)"></app-card>
+    </div>
+</div>

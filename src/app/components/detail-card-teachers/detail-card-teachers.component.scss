@@ -1,0 +1,35 @@
+.detail-card {
+    display: flex;
+    justify-content: center;
+
+    .title {
+        margin: 5px 0px;
+        color: #1c6be8;
+    }
+  
+    .level {
+        margin: 5px 0 0 0;
+        font-family: "apercu",sans-serif;
+    }
+    .button-display {
+        display: flex;
+        justify-content: flex-end;
+  
+        .my-button {
+            margin: 10px;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 18px;
+            color: #10069F;
+            background-color: white;
+            border-width: 2px;
+            border-color: #10069F;
+            cursor: pointer;
+        }
+
+        .my-button:hover {
+            background-color: #10069F;
+            color: white;
+        }
+    }
+}
