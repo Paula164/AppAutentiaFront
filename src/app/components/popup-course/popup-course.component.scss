@@ -1,10 +1,35 @@
+.mat-select{
+    font-size: 13px;
+}
 .pop-up{
     width: 400px;
-    font-size: 20px;
+    font-size: 16px Roboto;
+
+    li {list-style: none;}
+    .nombre li{list-style: none;}
+    ul{
+        padding: 0;
+    }
 
     .container {
         margin-top: 5%;
+        width: 100%;
+        color: rgba(0,0,0,.54);
+        font-family: 'Roboto', sans-serif;
 
+        .mat-form-field {
+            display: inline-block;
+            position: relative;
+            text-align: left;
+            width: 400px;
+        }
+
+
+        .mat-select-panel, .mat-optgroup-label, .mat-select-panel, .mat-option {
+            font-size: 300px;
+            line-height: 3em;
+            height: 3em;
+        }
         
         .mat-slide-toggle.mat-primary.mat-checked .mat-slide-toggle-thumb {
             background-color: #10069F;
@@ -36,3 +61,4 @@
         }
     }
 }
+

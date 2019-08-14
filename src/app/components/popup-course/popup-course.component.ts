@@ -1,5 +1,5 @@
 import {Component, Inject, OnInit} from '@angular/core';
-import {MAT_DIALOG_DATA, MatDialogRef, MatDialogModule} from '@angular/material';
+import {MAT_DIALOG_DATA, MatDialogRef, MatInputModule, MatDialogModule} from '@angular/material';
 import {Subscription} from 'rxjs';
 import { Teacher } from 'src/app/models/Teacher';
 import { Course } from 'src/app/models/Course';

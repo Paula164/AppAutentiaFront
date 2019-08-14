@@ -1,9 +1,29 @@
 <div class="detail-card">
-    <p class="title">{{course.title}}</p>
-    <p class="info">Nivel: {{course.level}}</p>
-    <p class="info">Horas: {{course.numberOfHours}}</p>
-    <p class="info">Profesor: {{course.teacher.teacherName}}</p>
-    <div class="tooltip">olle
-        <span class="tooltiptext">Tooltip text</span>
+    <div class="title-container">
+        <p class="title">{{course.title}}</p>
+        <p class="info">{{course.numberOfHours}}h</p>
+    </div>
+    <div class="footer">
+        <div class="teacher-container">
+            <img class="photo" src="{{course.teacher.teacherPhoto}}"/>
+            <p class="teacher">{{course.teacher.teacherName}}</p>
+        </div>
+        <div class="tooltip-container">
+            <div class="tooltip">
+                <ul><li *ngIf="course.level === 'Básico'"
+                        class="basic-class ">B
+                    </li>
+                    <li *ngIf="course.level === 'Intermedio'"
+                        class="intermediate-class ">I
+                    </li>
+                    <li *ngIf="course.level === 'Avanzado'"
+                        class="advanced-class ">A
+                    </li></ul>
+                <span [ngClass]="{ 'basic-class': course.level === 'Básico', 
+                'intermediate-class': course.level === 'Intermedio', 
+                'advanced-class': course.level === 'Avanzado'
+                }" class="tooltiptext ">{{course.level}}</span>
+            </div>
+        </div>
     </div>
 </div>

@@ -6,5 +6,6 @@ export class Course {
     level: string;
     numberOfHours: number;
     active: boolean;
+    coursePhoto: string;
     teacher: Teacher;
 }

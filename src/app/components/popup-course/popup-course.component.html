@@ -1,37 +1,51 @@
 <mat-dialog-content class="pop-up">
   <div class="container">
-    Course title:
-      <input type="text" placeholder="Title" [(ngModel)]="course.title">
+    <mat-form-field>
+      <mat-label>Course title</mat-label>
+      <input matInput type="text" placeholder="Title" [(ngModel)]="course.title">
+    </mat-form-field>
   </div>
   <div class="container">
-    Level:
-    <select [(ngModel)]="course.level">
-        <option selected value="0">Select a level...</option>
-        <option value="Básico">Basic</option>
-        <option value="Intermedio">Intermediate</option>
-        <option value="Avanzado">Advanced</option>
-      </select>
+    <mat-form-field>
+        <mat-select placeholder="Select a level for the course..." [(ngModel)]="course.level">
+          <mat-option value="Básico">Basic</mat-option>
+          <mat-option value="Intermedio">Intermediate</mat-option>
+          <mat-option value="Avanzado">Advanced</mat-option>
+        </mat-select>
+      </mat-form-field>
   </div>
   <div class="container">
-    Hours:
-    <input type="number" name="hours" min="1" max="100">
+    <mat-form-field>
+      <input matInput type="number" placeholder="Hours"  min="1" max="100">
+    </mat-form-field>
   </div>
   <div class="container">
-    Teacher:
-    <select [(ngModel)]="course.teacher.idTeacher">
-        <option selected value="0">Select a teacher...</option>
-        <option *ngFor="let teacher of teachers" [value]="teacher.idTeacher">{{teacher.teacherName}}</option>
-    </select>
+      <mat-form-field>
+          <mat-select  placeholder="Select a teacher for the course..." [(ngModel)]="course.teacher.idTeacher">
+            <mat-option *ngFor="let teacher of teachers" [value]="teacher.idTeacher" font-size="200px">{{teacher.teacherName}}</mat-option>
+          </mat-select>
+        </mat-form-field>
   </div>
+  <div class="container">
+      <mat-form-field>
+        <mat-label>Foto URL</mat-label>
+        <input matInput type="text" placeholder="URL" [(ngModel)]="course.coursePhoto">
+      </mat-form-field>
+    </div>
   <div class="container">
     Status:
-    <mat-slide-toggle color="primary" [(ngModel)]="course.active">Active</mat-slide-toggle>
+    <mat-slide-toggle color="primary" [(ngModel)]="course.active">
+      <ul><li *ngIf="!course.active">Inactive
+          </li>
+          <li *ngIf="course.active">Active
+          </li></ul>
+    </mat-slide-toggle>
   </div>
 </mat-dialog-content>
 
 <mat-dialog-actions class="pop-up">
   <div class="button-display">
-    <button mat-dialog-close class="my-button">Close</button>
     <button [mat-dialog-close]="course" type="button" class="my-button">Save</button>
+    <button mat-dialog-close class="my-button">Close</button>
   </div>
 </mat-dialog-actions>

@@ -17,7 +17,7 @@ import { CardTeachersComponent } from './components/card-teachers/card-teachers.
 import { CardListTeachersComponent } from './components/card-list-teachers/card-list-teachers.component';
 import { PopupCourseComponent } from './components/popup-course/popup-course.component';
 
-import {MatDialogModule, MatMenuModule, MatSelectModule} from '@angular/material';
+import {MatDialogModule, MatMenuModule, MatSelectModule, MatInputModule} from '@angular/material';
 import {BrowserAnimationsModule} from '@angular/platform-browser/animations';
 import {FormsModule} from '@angular/forms';
 import { PopupTeacherComponent } from './components/popup-teacher/popup-teacher.component';
@@ -25,6 +25,9 @@ import { MenuContainer } from './containers/menu/menu.container';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import {MatSlideToggleModule} from '@angular/material/slide-toggle';
 import { HomeView } from './views/home/home.view';
+import {MatFormFieldModule} from '@angular/material/form-field';
+
+import { MatIconModule } from "@angular/material/icon";
 
 
 
@@ -60,7 +63,10 @@ import { HomeView } from './views/home/home.view';
     FormsModule,
     MatMenuModule,
     MatToolbarModule,
-    MatSlideToggleModule
+    MatSlideToggleModule,
+    MatFormFieldModule,
+    MatIconModule,
+    MatInputModule
   ],
   providers: [],
   bootstrap: [AppComponent]

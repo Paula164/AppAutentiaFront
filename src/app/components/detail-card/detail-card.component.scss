@@ -1,9 +1,15 @@
 .detail-card {
     text-align: left;
     font-family: "Arial",sans-serif !important;
-    margin: 30px 0 30px 0;
+    margin: 30px 0 10px 0;
 
-    .title{
+    .title-container{
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid rgb(216, 216, 216);
+      margin-bottom: 10px;
+      
+      .title{
         color: black;
         text-transform: uppercase;
         font-weight: bold;
@@ -13,35 +19,117 @@
         display: inline-block;
         position: relative;
         margin: 0 0 10px 20px;
+      }
+      .info {
+        display: inline;
+        font-weight: lighter;
+        font-size: 14px;
+        margin: 0 20px 0 0;
+      }
     }
-  
-    .info {
-        margin: 10px 0 0 20px;
-        font-weight: light;
+    
+    .tooltip-container{
+      position: relative;
+      display: inline-block;
+      z-index: 50;
+      display: flex;
+      justify-content: flex-end;
+      font-weight: lighter;
+      font-size: 12px;
+      margin: 10px 20px 0 0;
+      border-top-color: rgb(216, 216, 216);
     }
     .tooltip {
-        position: relative;
-        display: inline-block;
-        border-bottom: 1px dotted black;
-        z-index: 50;
-        background-color: #FF4E4E;
-        border-radius: 99999px;
-      }
-      
-       .tooltip .tooltiptext {
-        visibility: hidden;
-        width: 120px;
-        background-color: aquamarine;
-        color: #fff;
-        text-align: center;
-        border-radius: 6px;
-        padding: 10px 0;
-        border-radius: 99999999px;
-      
-        position: absolute;
-      }
-      
-      .tooltip:hover .tooltiptext {
-        visibility: visible;
+      border-radius: 36px;
+      ul{
+        padding: 0px;
+        margin: 0px;
+        border-radius: 36px;
+        li{
+          position: relative;
+          color: #fff;
+          border-radius: 99999px;
+          padding: 10px;
+          width: 49%;
+          display: flex;
+          justify-content: center;
+        }
+        .basic-class{
+          background-color: #9FD2D6;
+        }
+        .intermediate-class{
+          background-color: #FF8601;
+        }
+        .advanced-class{
+          background-color: #FF4E4E;
+        }
       } 
+    }
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+    }   
+    .tooltiptext {
+      padding: 0px;
+      visibility: hidden;
+      width: 90px;
+      text-align: center;
+      color: #fff;
+      border-radius: 6px;
+      padding: 10px 0;
+      border-radius: 99999999px;
+      position: absolute;
+      bottom: 109%;
+      left: 17%;
+      margin-left: -60px;
+    }
+     .tooltiptext::after {
+      content: " ";
+      position: absolute;
+      top: 100%;
+      left: 80%;
+      margin-left: -5px;
+      border-width: 5px;
+      border-style: solid;
+    }  
 }
+.basic-class{
+  background-color: #9FD2D6;
+  &::after{
+    border-color: #9FD2D6 transparent transparent transparent;
+  }
+}
+.intermediate-class{
+  background-color: #FF8601;
+  &::after{
+    border-color: #FF8601 transparent transparent transparent;
+  }
+}
+.advanced-class{
+  background-color: #FF4E4E;
+  &::after{
+    border-color: #FF4E4E transparent transparent transparent;
+  }
+}
+.footer{
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 0 0 20px;
+  .teacher-container{
+    display: flex;
+    justify-content: flex-start;
+  }
+  .photo{
+    height: 50px;
+    border-radius: 50%;
+    z-index: 50;
+    transition: all .2s ease-in-out; 
+  }
+  .photo:hover { 
+    transform: scale(2.2); 
+  }
+  .teacher{
+    font-size: 14px;
+    margin-left: 10px;
+  }
+}
+

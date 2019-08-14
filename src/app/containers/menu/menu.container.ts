@@ -1,5 +1,4 @@
-import { Component, OnInit } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, OnInit, Inject } from '@angular/core';
 
 @Component({
   selector: 'app-menu-container',
@@ -8,8 +7,11 @@ import { RouterLink } from '@angular/router';
 })
 export class MenuContainer implements OnInit {
 
-  constructor() { }
+  constructor() {
+    
+  }
 
   ngOnInit() {
   }
+
 }
